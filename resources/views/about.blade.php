@@ -1,0 +1,50 @@
+@extends('master')
+
+@section('title')
+About Page
+@endsection
+
+@section('body')
+    <section class="py-5 bg-danger-subtle">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-8 mx-auto">
+                    <div class="card">
+                        <div class="card-header">
+                            Full Name Program
+                        </div>
+                        <div class="card-body">
+                            <form action="" method="POST">
+                                <div class="row mb-3">
+                                    <label class="col-sm-3">First Name</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" class="form-control" name="first_name"/>
+                                    </div>
+                                </div>
+                                <div class="row mb-3">
+                                    <label class="col-sm-3">Last Name</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" class="form-control" name="last_name"/>
+                                    </div>
+                                </div>
+                                <div class="row mb-3">
+                                    <label class="col-sm-3">Full Name</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" class="form-control"/>
+                                    </div>
+                                </div>
+                                <div class="row mb-3">
+                                    <label class="col-sm-3"></label>
+                                    <div class="col-sm-9">
+                                        <input type="submit" class="btn btn-success" value="Make Full Name"/>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+@endsection
+
