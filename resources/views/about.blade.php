@@ -14,7 +14,7 @@ About Page
                             Full Name Program
                         </div>
                         <div class="card-body">
-                            <form action="" method="POST">
+                            <form action="{{ route('make.full.name') }}" method="POST">
                                 <div class="row mb-3">
                                     <label class="col-sm-3">First Name</label>
                                     <div class="col-sm-9">
@@ -30,7 +30,7 @@ About Page
                                 <div class="row mb-3">
                                     <label class="col-sm-3">Full Name</label>
                                     <div class="col-sm-9">
-                                        <input type="text" class="form-control"/>
+                                        <input type="text" value="{{ session('full_name') }}" class="form-control"/>
                                     </div>
                                 </div>
                                 <div class="row mb-3">

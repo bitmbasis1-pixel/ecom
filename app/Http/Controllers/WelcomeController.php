@@ -22,4 +22,10 @@ class WelcomeController extends Controller
     {
         return view('contact');
     }
+
+    public function makeFullName(Request $request)
+    {
+        $fullName = $request->first_name.' '.$request->last_name;
+        return back()->with('full_name', $fullName);
+    }
 }
